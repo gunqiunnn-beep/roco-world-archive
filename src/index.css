@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* 羊皮纸底 / 墨色正文 */
+    --background: 42 56% 93%; /* #F7F1E3 */
+    --foreground: 33 15% 15%; /* #2B2620 */
+    /* 卡片面 */
+    --card: 47 100% 98%; /* #FFFDF6 */
+    --card-foreground: 33 15% 15%;
+    --popover: 47 100% 98%;
+    --popover-foreground: 33 15% 15%;
+    /* 主色：深松绿 */
+    --primary: 163 33% 27%; /* #2F5D50 */
+    --primary-foreground: 47 100% 98%;
+    /* 次要：灰绿辅助 */
+    --secondary: 104 10% 56%; /* #8A9B84 */
+    --secondary-foreground: 33 15% 15%;
+    /* 弱化文字：暖灰褐 */
+    --muted: 42 30% 88%;
+    --muted-foreground: 38 11% 38%; /* #6B6355 */
+    /* 点缀：金色 */
+    --accent: 39 67% 55%; /* #D9A441 */
+    --accent-foreground: 33 15% 15%;
+    /* 强调 / 危险：暖红 */
+    --destructive: 15 61% 47%; /* #C0532F */
+    --destructive-foreground: 47 100% 98%;
+    /* 默认边框用柔和暖灰；墨色描边请用 border-[#2B2620]/15 等任意值 */
+    --border: 35 18% 80%;
+    --input: 35 18% 80%;
+    --ring: 163 33% 27%;
+    --radius: 0.625rem;
+    --sidebar-background: 42 56% 93%;
+    --sidebar-foreground: 33 15% 15%;
+    --sidebar-primary: 163 33% 27%;
+    --sidebar-primary-foreground: 47 100% 98%;
+    --sidebar-accent: 39 67% 55%;
+    --sidebar-accent-foreground: 33 15% 15%;
+    --sidebar-border: 35 18% 80%;
+    --sidebar-ring: 163 33% 27%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family:
+      'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC',
+      system-ui, sans-serif;
+  }
+  .font-serif,
+  h1,
+  h2,
+  h3 {
+    font-family: 'Noto Serif SC', 'STSong', serif;
+  }
+}
